@@ -15,9 +15,4 @@
 
 ### Meeting Agendas
 
-1. [Agenda October 27 2020](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda-October-27-2020)
-2. [Agenda November 16 2020](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda-November-16-2020)
-3. [Agenda December 7 2020](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda-December-7-2020)
-4. [Agenda December 28 2020](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda-December-28-2020)
-5. [Agenda February 8 2022](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda-February-8th-2022)
-6. [Agenda March 1 2022](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda-March--1-2022)
+1. 
