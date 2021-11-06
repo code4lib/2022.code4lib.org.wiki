@@ -20,4 +20,5 @@
 - [FromSheetsToJekyll tool](https://phette23.github.io/fromSheetsToJekyll/)
 
 # Meeting Agendas & Minutes
+- [Meeting Template](https://github.com/code4lib/2022.code4lib.org/wiki/Meeting-Template)
 - [Agenda - November, 5th 2021](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda---November-5th-2021)
