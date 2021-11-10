@@ -18,6 +18,7 @@
 - [Website information gathering needs](https://github.com/code4lib/2022.code4lib.org/wiki/Information-gathering-needs)
 - [Project coding style guide](https://github.com/code4lib/2022.code4lib.org/wiki/Coding-Guide)
 - [FromSheetsToJekyll tool](https://phette23.github.io/fromSheetsToJekyll/)
+- How to schedule automatic PR merges - ADD DOCUMENTATION
 
 # Meeting Agendas & Minutes
 - [Meeting Template](https://github.com/code4lib/2022.code4lib.org/wiki/Meeting-Template)
