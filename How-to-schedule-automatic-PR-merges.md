@@ -3,9 +3,9 @@ We're using GitHub Actions to automate the merging of 'scheduled' pull requests,
 ## Scheduling a Merge
 To schedule a automated merge, add a schedule date to the end of the pull request description that looks like:
 
-`/schedule 2021-11-19`
+`2021-11-19T17:00-08:00`
 
-The workflow control file can be found in the `.github/workflows` directory, and is configured to run every day at 1am Pacific Standard Time.
+The above would schedule the PR merge for 5PM PST/8PM EST on November 19th, 2021. The workflow control file can be found in the `.github/workflows` directory, and is configured to run every day at 1am Pacific Standard Time.
 
 ## Anticipated Use Cases
 - open/close events associated with registration, voting, and volunteering opportunities
