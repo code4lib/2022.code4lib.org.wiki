@@ -23,3 +23,4 @@
 # Meeting Agendas & Minutes
 - [Meeting Template](https://github.com/code4lib/2022.code4lib.org/wiki/Meeting-Template)
 - [Agenda - November, 5th 2021](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda---November-5th-2021)
+- [Agenda - December, 3rd 2021](https://github.com/code4lib/2022.code4lib.org/wiki/Agenda-December-3-2021)
