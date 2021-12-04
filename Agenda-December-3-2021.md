@@ -1,11 +1,11 @@
 **Meeting Notes - December, 3rd 2021 @ 4:00pm EST**
 
 # Attendees
-- [ ] Derek Zoladz
-- [ ] Eric Phetteplace
-- [ ] Blake Carver
-- [ ] Jenn Colt
-- [ ] Ranti Junus
+- [x] Derek Zoladz
+- [x] Eric Phetteplace
+- [x] Blake Carver
+- [x] Jenn Colt
+- [x] Ranti Junus
 - [ ] Jerry Yarnetsky
 - [ ] Kaitlin Newson
 
