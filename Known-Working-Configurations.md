@@ -26,3 +26,14 @@ $ gem install bundler # install bundler
 $ bundle install # install project dependencies
 $ bundle exec jekyll serve # build the site & run a local dev server
 ```
+
+## macOS Big Sur w/ Ruby 3.0.0
+
+```
+➜ uname -a && rbenv --version && ruby --version && gem --version && bundle --version
+Darwin derek-mbp-personal.zoladz.local 20.3.0 Darwin Kernel Version 20.3.0
+rbenv 1.2.0
+ruby 3.0.0p0 (2020-12-25 revision 95aff21468) [x86_64-darwin20]
+RubyGems 3.2.3
+Bundler version 2.3.6
+```
