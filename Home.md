@@ -14,6 +14,7 @@
 
 # Website Data & Tools
 
+- [Known Working Build Configurations](https://github.com/code4lib/2022.code4lib.org/wiki/Known-Working-Configurations)
 - [Best Practices for passing data to the Website Working Group](https://github.com/code4lib/2022.code4lib.org/wiki/Best-Practices-for-passing-data-to-the-Website-Working-Group)
 - [Website information gathering needs](https://github.com/code4lib/2022.code4lib.org/wiki/Information-gathering-needs)
 - [Project coding style guide](https://github.com/code4lib/2022.code4lib.org/wiki/Coding-Guide)
